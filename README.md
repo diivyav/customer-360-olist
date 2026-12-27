@@ -46,6 +46,13 @@ This project uses customer analytics and RFM segmentation to identify valuable c
 - Evaluated historical customer lifetime value across segments.
 
 ## Power BI Dashboards
+### Executive Overview
+
+![Executive Overview](dashboard/executive_overview.png)
+
+### Customer & Operations Analytics
+
+![Customer Operations Analytics](dashboard/customer_operations.png)
 
 ### Executive Overview
 Provides a high-level view of customer metrics, revenue trends, customer segments, geographical distribution, reviews, and delivery performance.
